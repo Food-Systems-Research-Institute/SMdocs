@@ -250,6 +250,7 @@ get_dimension_ggraph_slim <- function(csv_path = NULL,
         stringr::str_to_title(name),
         NA
       )),
+      fill = "white",
       label.padding = ggplot2::unit(0.2, "lines"),
       label.r = ggplot2::unit(0.3, "lines"),
       label.size = index_label_size,

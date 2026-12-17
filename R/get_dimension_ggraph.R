@@ -273,7 +273,8 @@ get_dimension_ggraph <- function(
           NA
         )
       ),
-      label.padding = ggplot2::unit(0.2, "lines"),
+      fill = "white",
+      label.padding = ggplot2::unit(0.3, "lines"),
       label.r = ggplot2::unit(0.3, "lines"),
       label.size = index_label_size,
       size = index_font_size

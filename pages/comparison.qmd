@@ -37,8 +37,8 @@ pacman::p_load(
 )
 devtools::load_all()
 
-state_key <- readRDS('data/state_key.rds')
-fips_key <- readRDS('data/fips_key.rds')
+state_key <- SMdata::state_key
+fips_key <- SMdata::fips_key
 ne_states <- c('VT', 'NH', 'ME', 'MA', 'CT', 'RI') %>% sort
 ```
 
